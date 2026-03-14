@@ -1,0 +1,24 @@
+{
+  "name": "zk-agent-proof",
+  "version": "1.0.0",
+  "description": "ZK-Agent-Proof - Agent 行为零知识证明，证明'我做了正确的事'而不泄露数据",
+  "scripts": {
+    "compile": "hardhat compile",
+    "compile:circuit": "circom circuits/behavior.circom --r1cs --wasm --sym -o build",
+    "setup": "snarkjs groth16 setup build/behavior.r1cs pot.ptau circuit_0000.zkey",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js"
+  },
+  "keywords": ["zk", "zero-knowledge", "agent", "privacy", "compliance"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "circomlibjs": "^0.1.7"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "ethers": "^6.9.0",
+    "snarkjs": "^0.7.0"
+  }
+}

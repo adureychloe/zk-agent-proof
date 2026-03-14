@@ -1,0 +1,25 @@
+node_modules
+.env
+cache
+artifacts
+coverage
+coverage.json
+typechain
+typechain-types
+build
+
+# Hardhat files
+cache
+artifacts
+
+# Circom build files
+*.r1cs
+*.wasm
+*.sym
+*.zkey
+*.ptau
+
+# IDE
+.idea
+.vscode
+*.swp
